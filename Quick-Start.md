@@ -8,6 +8,17 @@ For newer teams or programmers with basic Java and WPILib knowledge.
 
 Check out the [BasicElevator](https://github.com/Team10219/TrackedController/tree/master/BasicElevator) for the elevator subsystem code.
 
+### Copy repo code into your folder:
+Copy this into the VSCode terminal (open with Ctrl + `) 
+
+Press enter until everything copies correctly
+```powershell
+git clone https://github.com/Team10219/TrackedController temp-repo
+New-Item -ItemType Directory -Name "BasicElevator" -Force
+Copy-Item -Path "temp-repo\BasicElevator\*" -Destination ".\BasicElevator\" -Recurse
+Remove-Item -Path "temp-repo" -Recurse -Force
+```
+
 The basic example demonstrates TrackedController in a simple, straightforward elevator subsystem without the complexity of IO layers or AdvantageKit logging. This is perfect for teams who want to:
 
 - ✅ **Start simple** - Focus on learning TrackedController without advanced patterns  
